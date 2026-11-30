@@ -1,8 +1,7 @@
 # System Health Report
 
-- **Date:** 2026-11-30 00:19:25 UTC
-- **Uptime:** up 0 minutes (load average: 0.35, 0.08, 0.03)
-- **Log entries (before this run):** 479 lines starting with "Run #" (485 raw lines in log.txt including header lines)
-- **Log entries (after this run):** 480
+- **Date:** 2026-11-30 06:17:17 UTC
+- **Uptime:** up 0 minutes (load average: 1.51, 0.38, 0.13)
+- **Log entries:** 480 by the "Run #" marker (486 raw lines, 6 header or blank), counted before this run's entry
 
-Status: healthy.
+**Status:** Healthy. A zero-minute uptime is expected on an ephemeral CI runner.
