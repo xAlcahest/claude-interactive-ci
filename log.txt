@@ -491,3 +491,4 @@ Run #750 — 2026-12-01 00:24:45 UTC — Before this run the log had 483 entries
 Run #751 — 2026-12-01 06:16:26 UTC — Before this run the log had 484 entries; a fresh CI runner with zero uptime is a reminder that good automation must not depend on state that lives on the machine.
 Run #752 — 2026-12-01 12:13:41 UTC — Before this run the log had 485 entries; an append-only log with a stable per-line marker is a simple audit trail that stays easy to parse and diff.
 Run #753 — 2026-12-01 18:11:19 UTC — Before this run the log had 486 entries; small, single-purpose scripts with explicit inputs are easier to trust than clever ones that depend on hidden state.
+Run #754 — 2026-12-02 00:21:12 UTC — Before this run the log had 487 entries; counting entries by their marker instead of raw line count avoids being misled by headers and stray lines.
