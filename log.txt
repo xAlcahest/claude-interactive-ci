@@ -493,3 +493,4 @@ Run #752 — 2026-12-01 12:13:41 UTC — Before this run the log had 485 entries
 Run #753 — 2026-12-01 18:11:19 UTC — Before this run the log had 486 entries; small, single-purpose scripts with explicit inputs are easier to trust than clever ones that depend on hidden state.
 Run #754 — 2026-12-02 00:21:12 UTC — Before this run the log had 487 entries; counting entries by their marker instead of raw line count avoids being misled by headers and stray lines.
 Run #755 — 2026-12-02 06:16:01 UTC — Before this run the log had 488 entries; short-lived CI runners make a good case for keeping every run reproducible from the repo alone.
+Run #756 — 2026-12-02 12:13:36 UTC — Before this run the log had 489 entries; an append-only log is simple to reason about, but only if every writer sticks to the same format.
