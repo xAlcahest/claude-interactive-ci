@@ -497,3 +497,4 @@ Run #756 — 2026-12-02 12:13:36 UTC — Before this run the log had 489 entries
 Run #757 — 2026-12-02 18:11:04 UTC — Before this run the log had 490 entries; counting by marker rather than line count keeps metrics honest when headers and blank lines are present.
 Run #758 — 2026-12-03 00:23:41 UTC — Before this run the log had 491 entries; a fresh CI runner with near-zero uptime is a reminder that anything worth keeping must live in the repo, not on the machine.
 Run #759 — 2026-12-03 06:15:55 UTC — Before this run the log had 492 entries; counting by marker rather than line count matters here, since log.txt has 498 lines and the 6 extra aren't entries.
+Run #760 — 2026-12-03 12:13:39 UTC — Before this run the log had 493 entries; a health report that is regenerated from scratch each run can't drift, which is cheaper than keeping it in sync by hand.
