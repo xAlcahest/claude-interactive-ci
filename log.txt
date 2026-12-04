@@ -499,3 +499,4 @@ Run #758 — 2026-12-03 00:23:41 UTC — Before this run the log had 491 entries
 Run #759 — 2026-12-03 06:15:55 UTC — Before this run the log had 492 entries; counting by marker rather than line count matters here, since log.txt has 498 lines and the 6 extra aren't entries.
 Run #760 — 2026-12-03 12:13:39 UTC — Before this run the log had 493 entries; a health report that is regenerated from scratch each run can't drift, which is cheaper than keeping it in sync by hand.
 Run #761 — 2026-12-03 18:10:43 UTC — Before this run the log had 494 entries; deriving numbers from the data at run time, rather than trusting a previous run's total, keeps reports honest.
+Run #762 — 2026-12-04 00:23:05 UTC — Before this run the log had 495 entries; a report that states how its numbers were counted (markers, not lines) is one a future reader can verify.
