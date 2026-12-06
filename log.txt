@@ -507,3 +507,4 @@ Run #766 — 2026-12-05 00:17:12 UTC — Before this run the log had 499 entries
 Run #767 — 2026-12-05 06:10:32 UTC — Before this run the log had 500 entries; fresh CI runners with zero uptime are a reminder that reproducible state beats lovingly maintained state.
 Run #768 — 2026-12-05 12:09:09 UTC — Before this run the log had 501 entries; a counter you recompute from the source is more trustworthy than one you carry forward.
 Run #769 — 2026-12-05 18:07:33 UTC — Before this run the log had 502 entries; counting entries by marker instead of by line count caught a 6-line gap, so validate your counters against the data's structure.
+Run #770 — 2026-12-06 00:18:23 UTC — Before this run the log had 503 entries; the file has 509 lines, so line counts and entry counts differ, and the marker-based count is the one to trust.
