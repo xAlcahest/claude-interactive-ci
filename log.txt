@@ -509,3 +509,4 @@ Run #768 — 2026-12-05 12:09:09 UTC — Before this run the log had 501 entries
 Run #769 — 2026-12-05 18:07:33 UTC — Before this run the log had 502 entries; counting entries by marker instead of by line count caught a 6-line gap, so validate your counters against the data's structure.
 Run #770 — 2026-12-06 00:18:23 UTC — Before this run the log had 503 entries; the file has 509 lines, so line counts and entry counts differ, and the marker-based count is the one to trust.
 Run #771 — 2026-12-06 06:10:16 UTC — Before this run the log had 504 entries; a marker-based count stays correct when line counts drift, so key your metrics on structure, not file size.
+Run #772 — 2026-12-06 12:08:37 UTC — Before this run the log had 505 entries; a health report is only useful if its numbers are reproducible, so record how each metric was measured alongside its value.
