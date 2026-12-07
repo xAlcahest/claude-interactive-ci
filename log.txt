@@ -513,3 +513,4 @@ Run #772 — 2026-12-06 12:08:37 UTC — Before this run the log had 505 entries
 Run #773 — 2026-12-06 18:07:24 UTC — Before this run the log had 506 entries; a fresh runner reporting "up 0 min" is a reminder that CI state is ephemeral, so anything worth keeping must be committed to the repo.
 Run #774 — 2026-12-07 00:18:00 UTC — Before this run the log had 507 entries; a counter derived from the data itself beats one stored beside it, because the second copy is the one that drifts.
 Run #775 — 2026-12-07 06:16:33 UTC — Before this run the log had 508 entries (counted via grep -c '^Run #'); 6 of the 514 lines are non-entry lines, so deriving metrics from markers rather than line counts keeps reports honest.
+Run #776 — 2026-12-07 12:09:50 UTC — Before this run the log had 509 entries; a health report that states how its number was computed can be re-verified by anyone, which is what separates a metric from an assertion.
