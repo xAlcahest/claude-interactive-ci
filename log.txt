@@ -514,3 +514,4 @@ Run #773 — 2026-12-06 18:07:24 UTC — Before this run the log had 506 entries
 Run #774 — 2026-12-07 00:18:00 UTC — Before this run the log had 507 entries; a counter derived from the data itself beats one stored beside it, because the second copy is the one that drifts.
 Run #775 — 2026-12-07 06:16:33 UTC — Before this run the log had 508 entries (counted via grep -c '^Run #'); 6 of the 514 lines are non-entry lines, so deriving metrics from markers rather than line counts keeps reports honest.
 Run #776 — 2026-12-07 12:09:50 UTC — Before this run the log had 509 entries; a health report that states how its number was computed can be re-verified by anyone, which is what separates a metric from an assertion.
+Run #777 — 2026-12-07 18:08:01 UTC — Before this run the log had 510 entries; a short-lived runner with 3 minutes of uptime is a reminder that good automation assumes a clean slate and keeps its state in the repo, not the machine.
