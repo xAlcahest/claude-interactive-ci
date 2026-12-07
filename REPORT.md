@@ -1,5 +1,5 @@
 # System Health Report
 
-- **Date:** 2026-12-06 18:07:32 UTC (`date -u`)
-- **Uptime:** up 0 min, load average 1.86, 0.48, 0.16 (`uptime`)
-- **Log entries:** 506 before this run (`grep -c '^Run #' log.txt`); the file has 512 lines, so entries and lines differ.
+- **Date:** Mon Dec 7 00:18:08 UTC 2026
+- **Uptime:** up 0 min (fresh CI runner), load average 0.56, 0.13, 0.04
+- **Log entries:** 507 before this run (counted as lines starting with `Run #` in log.txt; 513 total lines including header)
