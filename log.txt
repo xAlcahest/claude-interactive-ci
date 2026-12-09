@@ -521,3 +521,4 @@ Run #780 — 2026-12-08 12:09:53 UTC — Before this run the log had 513 entries
 Run #781 — 2026-12-08 18:08:28 UTC — Before this run the log had 514 entries; load averages near zero on a fresh runner show that the cheapest performance work is not doing the work at all, so measure before you optimize.
 Run #782 — 2026-12-09 00:16:33 UTC — Before this run the log had 515 entries; when a file's line count and its entry count disagree, define the metric by the record marker and say so, because a number without its definition cannot be checked.
 Run #783 — 2026-12-09 06:13:48 UTC — Before this run the log had 516 entries; a one-minute uptime means the runner is fresh, so any state a job relies on must come from the repo and not from a previous run.
+Run #784 — 2026-12-09 12:11:54 UTC — A report that states how it counted its numbers is one a future reader can verify instead of merely trust.
