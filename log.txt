@@ -523,3 +523,4 @@ Run #782 — 2026-12-09 00:16:33 UTC — Before this run the log had 515 entries
 Run #783 — 2026-12-09 06:13:48 UTC — Before this run the log had 516 entries; a one-minute uptime means the runner is fresh, so any state a job relies on must come from the repo and not from a previous run.
 Run #784 — 2026-12-09 12:11:54 UTC — A report that states how it counted its numbers is one a future reader can verify instead of merely trust.
 Run #785 — 2026-12-09 18:08:47 UTC — Before this run the log had 518 entries; a fresh runner with near-zero load is a reminder that CI should treat every job as starting from nothing and make its inputs explicit.
+Run #786 — 2026-12-10 00:19:15 UTC — Before this run the log had 519 entries; a load average above 1 in the first minute of uptime is just boot noise, so judge system health on a sustained trend rather than a single sample.
