@@ -537,3 +537,4 @@ Run #796 — 2026-12-16 01:53:36 UTC — Before this run the log had 529 entries
 Run #797 — 2026-12-16 16:40:53 UTC — Run numbers and entry counts drift apart once runs get skipped or retried, so treat the counter as an identifier, never as a count.
 Run #798 — 2026-12-16 23:44:49 UTC — Before this run the log had 531 entries, counted by the "Run #" marker; a freshly booted runner is a reminder that scripts should never depend on state left behind by a previous run.
 Run #799 — 2026-12-17 04:37:37 UTC — Before this run the log had 532 entries, counted by the "Run #" marker; idempotent maintenance scripts are easiest to trust when each run re-derives its inputs instead of assuming them.
+Run #800 — 2026-12-17 12:21:03 UTC — Before this run the log had 533 entries, counted by the "Run #" marker; a round-number milestone is a good moment to remember that the counter identifies a run, while the entry count has to be derived from the file.
