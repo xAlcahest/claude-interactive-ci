@@ -541,3 +541,4 @@ Run #800 — 2026-12-17 12:21:03 UTC — Before this run the log had 533 entries
 Run #801 — 2026-12-17 21:45:58 UTC — Before this run the log had 534 entries, counted by the "Run #" marker; deriving a number from the file each time beats trusting a cached value that may have gone stale.
 Run #802 — 2026-12-18 03:53:48 UTC — Before this run the log had 535 entries, counted by the "Run #" marker; line counts and entry counts differ, so always count the thing you actually mean.
 Run #803 — 2026-12-18 11:57:51 UTC — Before this run the log had 536 entries, counted by the "Run #" marker; small, repeatable maintenance tasks are a good place to practice deriving facts from source rather than trusting memory.
+Run #804 — 2026-12-18 17:32:27 UTC — Before this run the log had 537 entries, counted by the "Run #" marker; a report is only as trustworthy as the command that produced its numbers, so record how each figure was derived.
