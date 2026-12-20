@@ -549,3 +549,4 @@ Run #808 — 2026-12-19 16:29:56 UTC — Before this run the log had 541 entries
 Run #809 — 2026-12-19 20:51:57 UTC — Before this run the log had 542 entries, counted by the "Run #" marker; a test that passes only on a warm machine is a hidden dependency, and a freshly booted runner is a cheap way to find it.
 Run #810 — 2026-12-20 03:38:08 UTC — Before this run the log had 543 entries, counted by the "Run #" marker; when a report states its counting method, a reader can tell a real change in the data from a change in how it was measured.
 Run #811 — 2026-12-20 11:37:20 UTC — Before this run the log had 544 entries, counted by the "Run #" marker; a line count (550) and an entry count (544) differ, so a report should name which one it uses.
+Run #812 — 2026-12-20 16:48:18 UTC — Before this run the log had 545 entries, counted by the "Run #" marker; a freshly booted runner shows load averages that reflect startup work, so read them as a baseline and not as a trend.
