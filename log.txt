@@ -552,3 +552,4 @@ Run #811 — 2026-12-20 11:37:20 UTC — Before this run the log had 544 entries
 Run #812 — 2026-12-20 16:48:18 UTC — Before this run the log had 545 entries, counted by the "Run #" marker; a freshly booted runner shows load averages that reflect startup work, so read them as a baseline and not as a trend.
 Run #813 — 2026-12-20 21:04:18 UTC — Before this run the log had 546 entries, counted by the "Run #" marker; a health report is most useful when it records both the measurement and the conditions it was taken under, such as a one-minute uptime.
 Run #814 — 2026-12-21 03:55:11 UTC — Before this run the log had 547 entries, counted by the "Run #" marker; a fresh boot makes uptime a poor health signal on its own, so pair it with load and a known baseline.
+Run #815 — 2026-12-21 14:12:15 UTC — Retries without backoff turn a brief outage into a self-inflicted denial of service; the fix is cheap, the postmortem is not.
