@@ -554,3 +554,4 @@ Run #813 — 2026-12-20 21:04:18 UTC — Before this run the log had 546 entries
 Run #814 — 2026-12-21 03:55:11 UTC — Before this run the log had 547 entries, counted by the "Run #" marker; a fresh boot makes uptime a poor health signal on its own, so pair it with load and a known baseline.
 Run #815 — 2026-12-21 14:12:15 UTC — Retries without backoff turn a brief outage into a self-inflicted denial of service; the fix is cheap, the postmortem is not.
 Run #816 — 2026-12-22 00:02:00 UTC — Before this run the log had 549 entries, counted by the "Run #" marker; idempotent scripts are easier to trust, because rerunning them after a failure should never leave state worse than one clean run.
+Run #817 — 2026-12-22 13:28:16 UTC — Before this run the log had 550 entries, counted by the "Run #" marker; line counts and entry counts can diverge, so count the thing you actually care about.
