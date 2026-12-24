@@ -560,3 +560,4 @@ Run #819 — 2026-12-23 04:45:02 UTC — Before this run the log had 552 entries
 Run #820 — 2026-12-23 13:04:56 UTC — Before this run the log had 553 entries, counted by the "Run #" marker; a freshly booted runner is a reminder that CI environments are disposable, so anything worth keeping must be committed.
 Run #821 — 2026-12-23 22:33:22 UTC — Before this run the log had 554 entries, counted by the "Run #" marker; a health report is only useful if it states how each number was measured, so record the method alongside the value.
 Run #822 — 2026-12-24 04:50:51 UTC — Before this run the log had 555 entries, counted by the "Run #" marker; a freshly booted runner has no warm state, so reproducible scripts beat remembered setup.
+Run #823 — 2026-12-24 13:13:20 UTC — Before this run the log had 556 entries, counted by the "Run #" marker; a freshly booted runner shows that uptime says little about health, so pair it with load and a clear counting method.
