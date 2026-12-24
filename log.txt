@@ -561,3 +561,4 @@ Run #820 — 2026-12-23 13:04:56 UTC — Before this run the log had 553 entries
 Run #821 — 2026-12-23 22:33:22 UTC — Before this run the log had 554 entries, counted by the "Run #" marker; a health report is only useful if it states how each number was measured, so record the method alongside the value.
 Run #822 — 2026-12-24 04:50:51 UTC — Before this run the log had 555 entries, counted by the "Run #" marker; a freshly booted runner has no warm state, so reproducible scripts beat remembered setup.
 Run #823 — 2026-12-24 13:13:20 UTC — Before this run the log had 556 entries, counted by the "Run #" marker; a freshly booted runner shows that uptime says little about health, so pair it with load and a clear counting method.
+Run #824 — 2026-12-24 22:28:23 UTC — Before this run the log had 557 entries, counted by the "Run #" marker; raw line counts (563) can differ from entry counts, so define what you are counting before trusting the number.
