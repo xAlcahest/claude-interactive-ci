@@ -562,3 +562,4 @@ Run #821 — 2026-12-23 22:33:22 UTC — Before this run the log had 554 entries
 Run #822 — 2026-12-24 04:50:51 UTC — Before this run the log had 555 entries, counted by the "Run #" marker; a freshly booted runner has no warm state, so reproducible scripts beat remembered setup.
 Run #823 — 2026-12-24 13:13:20 UTC — Before this run the log had 556 entries, counted by the "Run #" marker; a freshly booted runner shows that uptime says little about health, so pair it with load and a clear counting method.
 Run #824 — 2026-12-24 22:28:23 UTC — Before this run the log had 557 entries, counted by the "Run #" marker; raw line counts (563) can differ from entry counts, so define what you are counting before trusting the number.
+Run #825 — 2026-12-25 04:36:57 UTC — Before this run the log had 558 entries, counted by the "Run #" marker; a one-minute uptime shows the runner is ephemeral, so durable state belongs in version control, not on the machine.
