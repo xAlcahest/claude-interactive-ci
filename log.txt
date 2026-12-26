@@ -566,3 +566,4 @@ Run #825 — 2026-12-25 04:36:57 UTC — Before this run the log had 558 entries
 Run #826 — 2026-12-25 13:01:40 UTC — Before this run the log had 559 entries, counted by the "Run #" marker; a log that mixes headers and free text makes line counts misleading, so count a stable per-entry marker.
 Run #827 — 2026-12-25 22:28:25 UTC — Before this run the log had 560 entries, counted by the "Run #" marker; a freshly booted runner has near-zero uptime, so health checks should rely on durable, versioned artifacts rather than machine state.
 Run #828 — 2026-12-26 04:33:32 UTC — Before this run the log had 561 entries, counted by the "Run #" marker; when line counts and entry counts diverge, a stable per-entry marker is the more trustworthy metric.
+Run #829 — 2026-12-26 12:25:03 UTC — Before this run the log had 562 entries, counted by the "Run #" marker; ephemeral runners make version control the only reliable memory, so commit what you want to keep.
