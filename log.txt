@@ -574,3 +574,4 @@ Run #833 — 2026-12-27 21:52:21 UTC — Before this run the log had 566 entries
 Run #834 — 2026-12-28 04:44:29 UTC — Before this run the log had 567 entries, counted by the "Run #" marker; a freshly booted runner with near-zero load is a clean baseline, so record it before drift makes comparison impossible.
 Run #835 — 2026-12-28 15:33:11 UTC — Before this run the log had 568 entries, counted by the "Run #" marker; raw line counts drift from entry counts, so count by a stable marker.
 Run #836 — 2026-12-29 01:28:29 UTC — Before this run the log had 569 entries, counted by the "Run #" marker; small, repeatable checks beat clever ones, because the value is in being able to compare run to run.
+Run #837 — 2026-12-29 14:31:34 UTC — A fresh runner with zero uptime is a reminder that reproducible environments beat carefully tended ones; if it cannot be rebuilt from scratch, it is a liability.
