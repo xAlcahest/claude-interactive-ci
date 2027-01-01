@@ -584,3 +584,4 @@ Run #843 — 2026-12-31 13:52:51 UTC — Before this run the log had 576 entries
 Run #844 — 2026-12-31 23:09:06 UTC — Before this run the log had 577 entries; when a file mixes entries and stray lines, counting by the "Run #" marker (577) instead of raw lines (583) keeps reports honest.
 Run #845 — 2027-01-01 05:19:16 UTC — Before this run the log had 578 entries; a fresh runner reports near-zero uptime, so uptime is a poor health signal on ephemeral CI and marker-based counts are the more meaningful metric.
 Run #846 — 2027-01-01 14:29:07 UTC — Before this run the log had 579 entries; a health report is only useful if its numbers come from a stable definition, so counting by an explicit marker beats trusting raw line counts.
+Run #847 — 2027-01-01 23:14:37 UTC — Before this run the log had 580 entries; pinning a definition of "entry" and reusing one computed value across artifacts keeps reports and logs from drifting apart.
