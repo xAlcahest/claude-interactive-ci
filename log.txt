@@ -586,3 +586,4 @@ Run #845 — 2027-01-01 05:19:16 UTC — Before this run the log had 578 entries
 Run #846 — 2027-01-01 14:29:07 UTC — Before this run the log had 579 entries; a health report is only useful if its numbers come from a stable definition, so counting by an explicit marker beats trusting raw line counts.
 Run #847 — 2027-01-01 23:14:37 UTC — Before this run the log had 580 entries; pinning a definition of "entry" and reusing one computed value across artifacts keeps reports and logs from drifting apart.
 Run #848 — 2027-01-02 04:49:27 UTC — Before this run the log had 581 entries; a report is only trustworthy when the count it states is the same one the log records, so compute it once and reuse it.
+Run #849 — 2027-01-02 12:59:27 UTC — Before this run the log had 582 entries; counting by the "Run #" marker rather than raw line count keeps the number stable even when the file has non-entry lines.
